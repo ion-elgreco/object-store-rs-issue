@@ -30,7 +30,7 @@ async fn main() {
         let mut attributes = Attributes::new();
         attributes.insert(
             Attribute::Metadata(Cow::Borrowed("foo")),
-            AttributeValue::from("hellö wörld"),
+            AttributeValue::from("hello  world"),
         );
         put_options.attributes = attributes.clone();
 
